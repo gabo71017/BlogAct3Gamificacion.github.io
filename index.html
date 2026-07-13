@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Gamificación y Educación | Institución Educativa Agropecuaria Bernardino Becerra Rodríguez
+</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Iconos -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#f5f7fa;
+color:#333;
+line-height:1.7;
+
+transition:.4s;
+
+}
+
+
+/* MODO OSCURO */
+
+.dark{
+
+background:#121212;
+color:#eee;
+
+}
+
+.dark .card,
+.dark section{
+
+background:#1e1e1e;
+
+}
+
+.dark nav{
+
+background:#000;
+
+}
+
+
+
+/* NAV */
+
+nav{
+
+position:fixed;
+top:0;
+width:100%;
+background:#00695c;
+padding:15px;
+z-index:1000;
+
+}
+
+
+nav ul{
+
+display:flex;
+justify-content:center;
+gap:25px;
+list-style:none;
+
+}
+
+
+nav a{
+
+color:white;
+text-decoration:none;
+font-weight:600;
+
+}
+
+
+nav a:hover{
+
+color:#ffd54f;
+
+}
+
+
+
+/* PORTADA */
+
+header{
+
+height:100vh;
+
+background:
+
+linear-gradient(
+rgba(0,0,0,.65),
+rgba(0,0,0,.65)
+),
+
+url("https://images.unsplash.com/photo-1509062522246-3755977927d7");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+color:white;
+
+padding:20px;
+
+}
+
+
+header h1{
+
+font-size:45px;
+
+}
+
+
+header p{
+
+font-size:20px;
+margin-top:20px;
+
+}
+
+
+.btn{
+
+display:inline-block;
+margin-top:30px;
+padding:12px 25px;
+background:#ffd54f;
+color:#333;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+
+/* SECCIONES */
+
+
+section{
+
+padding:80px 10%;
+background:white;
+margin:20px 0;
+
+}
+
+
+h2{
+
+text-align:center;
+color:#00695c;
+margin-bottom:40px;
+font-size:32px;
+
+}
+
+
+.card-container{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+
+}
+
+
+.card{
+
+background:#fff;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+transition:.3s;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+.card i{
+
+font-size:35px;
+color:#00695c;
+margin-bottom:15px;
+
+}
+
+
+
+img{
+
+width:100%;
+border-radius:15px;
+
+}
+
+
+
+/* EXPERIENCIAS */
+
+
+.experiencia{
+
+border-left:6px solid #00695c;
+padding:20px;
+margin:20px 0;
+
+}
+
+
+
+/* LISTAS */
+
+
+ul{
+
+margin-left:30px;
+
+}
+
+
+li{
+
+margin-bottom:8px;
+
+}
+
+
+
+/* BOTON OSCURO */
+
+
+#darkBtn{
+
+position:fixed;
+right:20px;
+bottom:20px;
+
+background:#00695c;
+color:white;
+
+padding:15px;
+border-radius:50%;
+cursor:pointer;
+
+}
+
+
+
+/* ARRIBA */
+
+#top{
+
+position:fixed;
+right:20px;
+bottom:80px;
+
+background:#ffd54f;
+padding:12px;
+border-radius:50%;
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#004d40;
+color:white;
+text-align:center;
+padding:30px;
+
+}
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:700px){
+
+nav ul{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+header h1{
+
+font-size:30px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<nav>
+
+<ul>
+
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#concepto">Concepto</a></li>
+<li><a href="#corrientes">Corrientes</a></li>
+<li><a href="#experiencias">Experiencias</a></li>
+<li><a href="#contexto">Contexto</a></li>
+<li><a href="#referencias">Referencias</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<header id="inicio">
+
+
+<div>
+
+<h1>
+Gamificación y Educación
+</h1>
+
+
+<p>
+Una estrategia innovadora para transformar el aprendizaje
+</p>
+
+
+<p>
+Institución Educativa Agropecuaria Bernardino Becerra Rodríguez
+<br>
+Paimadó - Río Quito, Chocó
+</p>
+
+
+<a href="#concepto" class="btn">
+Explorar contenido
+</a>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+<section id="concepto">
+
+<h2>
+¿Qué es la gamificación?
+</h2>
+
+
+<p>
+
+La gamificación es una estrategia pedagógica que incorpora elementos propios del juego dentro de los procesos educativos con el propósito de aumentar la motivación, fortalecer la participación y favorecer aprendizajes significativos.
+
+</p>
+
+
+<p>
+
+Mediante elementos como retos, niveles, puntos, insignias, recompensas y misiones, los estudiantes participan activamente en experiencias educativas donde construyen conocimiento, solucionan problemas y desarrollan competencias.
+
+</p>
+
+
+</section>
+
+
+
+
+
+<section>
+
+<h2>
+Relación entre gamificación y educación
+</h2>
+
+
+<div class="card-container">
+
+
+<div class="card">
+
+<i class="fa-solid fa-user-graduate"></i>
+
+<h3>
+Nuevo papel del estudiante
+</h3>
+
+<p>
+El estudiante deja de ser receptor de información y se convierte en protagonista del aprendizaje mediante experiencias activas.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-chalkboard-user"></i>
+
+<h3>
+Nuevo papel docente
+</h3>
+
+<p>
+El docente se convierte en diseñador de experiencias, orientador y facilitador del aprendizaje.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-gamepad"></i>
+
+<h3>
+Aprendizaje dinámico
+</h3>
+
+<p>
+Los contenidos académicos se transforman en retos significativos relacionados con la realidad del estudiante.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section id="corrientes">
+
+
+<h2>
+Corrientes pedagógicas que sustentan la gamificación
+</h2>
+
+
+
+<div class="card-container">
+
+
+<div class="card">
+
+<h3>
+Constructivismo
+</h3>
+
+<p>
+Jean Piaget y Lev Vygotsky plantean que el estudiante construye conocimiento mediante la experiencia, la interacción social y la resolución de problemas.
+</p>
+
+<p>
+La gamificación permite aprender mediante retos, exploración y colaboración.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Aprendizaje Significativo
+</h3>
+
+<p>
+David Ausubel plantea que el aprendizaje adquiere sentido cuando los nuevos conocimientos se relacionan con experiencias previas.
+</p>
+
+<p>
+Los retos gamificados conectan los contenidos con situaciones reales.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Aprendizaje Basado en Problemas
+</h3>
+
+<p>
+Los estudiantes desarrollan soluciones a situaciones reales mediante investigación, análisis y pensamiento crítico.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Conectivismo
+</h3>
+
+<p>
+George Siemens explica que el aprendizaje ocurre mediante redes, tecnologías y colaboración.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Mediaciones Tecnológicas
+</h3>
+
+<p>
+Las TIC enriquecen el aprendizaje mediante plataformas como Kahoot, Quizizz, Educaplay y Genially.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="experiencias">
+
+
+<h2>
+Experiencias de gamificación a nivel mundial
+</h2>
+
+
+
+<div class="experiencia">
+
+<h3>
+Classcraft - Canadá
+</h3>
+
+<p>
+Transforma el aula en un juego de rol donde los estudiantes crean personajes, trabajan colaborativamente y reciben recompensas.
+</p>
+
+</div>
+
+
+
+<div class="experiencia">
+
+<h3>
+Kahoot - Noruega
+</h3>
+
+<p>
+Plataforma utilizada para crear cuestionarios interactivos y evaluaciones gamificadas.
+</p>
+
+</div>
+
+
+
+<div class="experiencia">
+
+<h3>
+Duolingo - Estados Unidos
+</h3>
+
+<p>
+Integra niveles, puntos, insignias y recompensas para fortalecer el aprendizaje de idiomas.
+</p>
+
+</div>
+
+
+
+<div class="experiencia">
+
+<h3>
+Minecraft Education
+</h3>
+
+<p>
+Permite aprender mediante construcción de escenarios, creatividad y resolución de problemas.
+</p>
+
+</div>
+
+
+
+<div class="experiencia">
+
+<h3>
+Escape Rooms Educativos
+</h3>
+
+<p>
+Los estudiantes trabajan en equipo para superar desafíos y alcanzar objetivos.
+</p>
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<section id="contexto">
+
+
+<h2>
+Aplicación en la Institución Educativa Agropecuaria Bernardino Becerra Rodríguez
+</h2>
+
+
+<p>
+
+La institución ubicada en Paimadó, municipio de Río Quito (Chocó), posee un contexto rural con riqueza ambiental, cultural y agropecuaria que permite implementar experiencias gamificadas relacionadas con el territorio.
+
+</p>
+
+
+
+<div class="card-container">
+
+
+<div class="card">
+
+<h3>
+Guardianes del Río Quito
+</h3>
+
+<p>
+Misiones relacionadas con conservación ambiental, biodiversidad y protección de fuentes hídricas.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+Misión Agropecuaria
+</h3>
+
+<p>
+Retos sobre huertas escolares, cultivos tradicionales y producción sostenible.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+Exploradores del Chocó
+</h3>
+
+<p>
+Actividades sobre cultura afrocolombiana, historia y patrimonio cultural.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section>
+
+
+<h2>
+Beneficios de la gamificación
+</h2>
+
+
+<ul>
+
+<li>Aumenta la motivación.</li>
+
+<li>Favorece aprendizajes significativos.</li>
+
+<li>Promueve el trabajo colaborativo.</li>
+
+<li>Desarrolla pensamiento crítico.</li>
+
+<li>Fortalece la autonomía.</li>
+
+<li>Incrementa la participación.</li>
+
+<li>Favorece el uso pedagógico de las TIC.</li>
+
+</ul>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="referencias">
+
+
+<h2>
+Referencias APA 7
+</h2>
+
+
+<ul>
+
+<li>Boude Figueredo, O., & Ruiz, M. (2009). TIC y aprendizaje basado en problemas.</li>
+
+<li>Muñoz Rojas, H. A. (2016). Mediaciones tecnológicas: nuevos escenarios de la práctica pedagógica.</li>
+
+<li>Sobrino Morrás, Á. (2014). Aportaciones del conectivismo como modelo pedagógico post-constructivista.</li>
+
+<li>Batlle, J. (2016). Gamificación para el desarrollo de la comunicación intercultural.</li>
+
+<li>Marrón, A. M. (2018). Gamificación en el aula: gincana de programación.</li>
+
+</ul>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+<h3>
+Gamificación y Educación
+</h3>
+
+<p>
+Transformando la escuela mediante experiencias significativas de aprendizaje.
+</p>
+
+
+</footer>
+
+
+
+
+
+<div id="darkBtn" onclick="modoOscuro()">
+
+<i class="fa-solid fa-moon"></i>
+
+</div>
+
+
+<div id="top">
+
+<a href="#inicio">
+↑
+</a>
+
+</div>
+
+
+
+<script>
+
+function modoOscuro(){
+
+document.body.classList.toggle("dark");
+
+}
+
+</script>
+
+
+</body>
+</html>
